@@ -2,9 +2,11 @@
 
 > **이상한 가게에 갇혔다.** 손을 뻗어 잡고, 들여다보고, 귀 기울여라. 탈출의 열쇠는 당신의 오감에 있다.
 
-![Strange Store](docs/preview.gif)
+<div align="center">
+  <img width="400" height="225" alt="Image" src="https://github.com/user-attachments/assets/b0bae20b-1a26-4294-813f-b48750bd2c47" />
+</div>
 
-🎬 **[전체 시연 영상](https://youtu.be/04h8qG0xTGE)** · **[1분 요약](https://youtu.be/DoT0BvP92hY)**
+![Strange Store](docs/preview.gif)
 
 ---
 
